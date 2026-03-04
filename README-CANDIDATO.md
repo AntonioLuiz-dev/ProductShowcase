@@ -71,7 +71,7 @@ Tive dificuldades em alguns momento pois há no projeto algumas tecnologias que 
 
 ## Seção 3 — Link para Deploy
 
-> _Cole aqui o link após o deploy (ex: Vercel, Netlify)._
+> product-showcase-coral-two.vercel.app
 
 ---
 
